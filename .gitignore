@@ -1,0 +1,7 @@
+# Hash Generator
+*.class
+*.jar
+*.log
+target/
+.idea/
+*.iml
